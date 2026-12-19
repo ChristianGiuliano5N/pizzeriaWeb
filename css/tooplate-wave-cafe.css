@@ -1,0 +1,5 @@
+/* Tooplate 2121 Wave Cafe (stile semplificato) */
+body{font-family:sans-serif;background:#123;color:#fff}
+.tm-tab-content{display:none}.tm-tab-content:target{display:block}
+.tm-list-item{display:flex;gap:12px;margin:10px;background:#0008}
+.tm-list-item-img{width:120px}.tm-list-item-price{float:right}
