@@ -4,3 +4,4 @@ ogni sviluppatore deve aggiungere due portate nel proprio menu':
 - sviluppatore b: assegnato al menu' dolci
 - sviluppatore c: assegnato al menu' bevande
 - svi-B: aggiunto 1 item (Pastiera napoletana)
+- svi-A: aggiunto 1 item (Pizza Margherita)
