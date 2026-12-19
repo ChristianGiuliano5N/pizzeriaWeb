@@ -7,3 +7,4 @@ ogni sviluppatore deve aggiungere due portate nel proprio menu':
 - svi-B: aggiunto 1 item (Pastiera napoletana)
 - svi-A: aggiunto 1 item (Pizza Margherita)
 - svi-B: aggiunto 2 item (Tiramisuper)
+- svi-A: aggiunto 2 item (Pizza Diavola)
